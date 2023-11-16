@@ -1,3 +1,3 @@
-BabelTV Documentation 📖
+# 📖 Home
 
-Information relating to the codebase is stored here for quick access.
+This is the BabelTV repository documentation. Information relating to the codebase is stored here for quick access.
